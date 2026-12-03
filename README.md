@@ -1,6 +1,6 @@
-# Lunar Identifier for OneClient
+# Moonmark
 
-A small Minecraft 1.8.9 client mod that shows the Lunar Client logo beside Lunar players in the Tab list. It uses the player's logo color and, when present, their Lunar+ color. It has been tested with OneClient's Ornithe/Fabric 1.8.9 profile on Linux.
+Moonmark is a small Minecraft 1.8.9 client mod that shows the Lunar Client logo beside Lunar players in the Tab list. It uses the player's logo color and, when present, their Lunar+ color. It has been tested with OneClient's Ornithe/Fabric 1.8.9 profile on Linux.
 
 This is an independent project and is not affiliated with or endorsed by Lunar Client or Polyfrost. Lunar's service and protocol are private and may change without notice.
 
