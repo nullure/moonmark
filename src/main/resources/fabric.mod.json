@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"lunar_identifier","version":"0.1.0","name":"Lunar Identifier","environment":"client","entrypoints":{"client":["lunarid.LunarId"]},"mixins":["lunarid.mixins.json"],"depends":{"fabricloader":">=0.15.0","minecraft":"1.8.9","java":">=17"}}
